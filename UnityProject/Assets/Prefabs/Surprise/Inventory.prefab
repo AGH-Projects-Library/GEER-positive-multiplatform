@@ -1,0 +1,66 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1 &3557168505860710935
+GameObject:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  serializedVersion: 6
+  m_Component:
+  - component: {fileID: 7743195817893621290}
+  - component: {fileID: 7681350827881594111}
+  m_Layer: 0
+  m_Name: Inventory
+  m_TagString: Untagged
+  m_Icon: {fileID: 0}
+  m_NavMeshLayer: 0
+  m_StaticEditorFlags: 0
+  m_IsActive: 1
+--- !u!4 &7743195817893621290
+Transform:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3557168505860710935}
+  serializedVersion: 2
+  m_LocalRotation: {x: 0, y: 0, z: 0, w: 1}
+  m_LocalPosition: {x: -0.76043004, y: 0.82581097, z: 0.27460003}
+  m_LocalScale: {x: 1, y: 1, z: 1}
+  m_ConstrainProportionsScale: 0
+  m_Children: []
+  m_Father: {fileID: 0}
+  m_LocalEulerAnglesHint: {x: 0, y: 0, z: 0}
+--- !u!114 &7681350827881594111
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 3557168505860710935}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: b8d5985355c0c1641804bb04da3f3a73, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: 
+  slots:
+  - {fileID: 11400000, guid: a216079b41428004492cfc194716d15f, type: 2}
+  - {fileID: 11400000, guid: 1f72d0d023a52264cacc12152a4aa23b, type: 2}
+  - {fileID: 11400000, guid: 86b9aa37b4d66654cb69a55434c5464a, type: 2}
+  - {fileID: 11400000, guid: 73ed7d108a2cb7d4e87fa8fc37a0b209, type: 2}
+  - {fileID: 11400000, guid: d31a02ceb933cd245a8728c54b9e08e4, type: 2}
+  currentSlotIndex: 0
+  thumbstickInput:
+    m_UseReference: 0
+    m_Action:
+      m_Name: Thumbstick Input
+      m_Type: 0
+      m_ExpectedControlType: 
+      m_Id: e1ec7b09-acfe-46ad-9f3a-5b3eeacb6b57
+      m_Processors: 
+      m_Interactions: 
+      m_SingletonActionBindings: []
+      m_Flags: 0
+    m_Reference: {fileID: 0}
+  gunHolder: {fileID: 0}
